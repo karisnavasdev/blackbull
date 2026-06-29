@@ -1,4 +1,4 @@
-const CA = 'bullpump';
+const CA = 'C9546c2s3cqqgys9MbMgq6D58bACKBpjoW4AwQaWpump';
 
 const copyBtn = document.getElementById('copy-ca');
 const toast = document.getElementById('toast');
